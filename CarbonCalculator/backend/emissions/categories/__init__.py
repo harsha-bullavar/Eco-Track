@@ -1,0 +1,2 @@
+"""Activity-category emission calculations."""
+

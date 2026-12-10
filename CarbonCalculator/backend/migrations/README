@@ -1,0 +1,23 @@
+EcoTrack database migrations
+============================
+
+The activity-tracking revision only creates `activity_record` and
+`footprint_estimate` (plus their indexes). It does not alter or remove the
+legacy `user` or `footprint_record` tables. The migration skips these new
+tables if the non-destructive `flask init-db` command has already created
+them.
+
+Run commands from the backend directory with the deployment's normal
+`FLASK_CONFIG`, `FLASK_SECRET_KEY`, `DATABASE_URL`, and rate-limit settings.
+
+For an existing database, take an external backup and apply:
+
+    flask --app application:create_app db upgrade
+
+For a fresh database:
+
+    flask --app application:create_app init-db
+    flask --app application:create_app db stamp head
+
+The migration has no downgrade operation: reversing it would delete user
+activity and estimate records.

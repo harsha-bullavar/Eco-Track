@@ -1,0 +1,402 @@
+{
+  "dataset_version": "1.0.0",
+  "last_source_reviewed": "2026-12-08",
+  "factors": [
+    {
+      "factor_id": "gb_electricity_grid_2026",
+      "category": "electricity",
+      "activity_type": "grid_electricity",
+      "factor_value": 0.13096,
+      "activity_unit": "kWh",
+      "factor_unit": "kg CO2e/kWh",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "CO2, CH4 and N2O, as reported by DESNZ",
+      "components": {
+        "CO2": 0.12943,
+        "CH4": 0.00067,
+        "N2O": 0.00086
+      },
+      "boundary": "UK location-based grid generation (Scope 2); excludes transmission and distribution losses and upstream fuel supply.",
+      "methodology": "Multiply metered kWh by the calendar-year location-based UK grid-generation factor. For Indian activity this is an international proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "UK electricity",
+        "location": "Row 25, Electricity generated / Electricity: UK / kWh",
+        "value": 0.13096,
+        "unit": "kg CO2e/kWh"
+      }
+    },
+    {
+      "factor_id": "gb_lpg_combustion_2026",
+      "category": "lpg",
+      "activity_type": "lpg_combustion",
+      "factor_value": 2.93936095,
+      "activity_unit": "kg",
+      "factor_unit": "kg CO2e/kg",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "CO2, CH4 and N2O from fuel combustion, as reported by DESNZ",
+      "components": {
+        "CO2": 2.93518,
+        "CH4": 0.0025536,
+        "N2O": 0.00162735
+      },
+      "boundary": "Direct combustion of LPG at a controlled site (Scope 1); excludes upstream fuel production and distribution.",
+      "methodology": "Multiply LPG mass in kg by the DESNZ tonne-based factor divided by 1000 kg per tonne. For Indian activity this is an international proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "source_conversion": "2939.36095 kg CO2e/tonne divided by 1000 kg/tonne; gas components converted the same way.",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Fuels",
+        "location": "Row 35, LPG / tonnes",
+        "value": 2939.36095,
+        "unit": "kg CO2e/tonne"
+      }
+    },
+    {
+      "factor_id": "gb_natural_gas_m3_combustion_2026",
+      "category": "natural_gas",
+      "activity_type": "natural_gas_combustion",
+      "factor_value": 2.02633,
+      "activity_unit": "m3",
+      "factor_unit": "kg CO2e/m3",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "CO2, CH4 and N2O from fuel combustion, as reported by DESNZ",
+      "components": {
+        "CO2": 2.02231,
+        "CH4": 0.00307,
+        "N2O": 0.00095
+      },
+      "boundary": "Direct combustion of UK natural gas at a controlled site (Scope 1); excludes upstream fuel production and distribution. Volume basis follows the UK source.",
+      "methodology": "Multiply cubic metres by the source factor. Indian gas composition, calorific value, pressure and standard-volume basis may differ; use in India is an international proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Fuels",
+        "location": "Row 40, Natural gas / cubic metres",
+        "value": 2.02633,
+        "unit": "kg CO2e/m3"
+      }
+    },
+    {
+      "factor_id": "gb_average_petrol_car_2026",
+      "category": "transport",
+      "activity_type": "average_petrol_car",
+      "factor_value": 0.16152,
+      "activity_unit": "vehicle_km",
+      "factor_unit": "kg CO2e/vehicle_km",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "CO2, CH4 and N2O from vehicle operation, as reported by DESNZ",
+      "components": {
+        "CO2": 0.16084,
+        "CH4": 0.00036,
+        "N2O": 0.00032
+      },
+      "boundary": "Average petrol passenger-car direct operation (Scope 1); excludes well-to-tank fuel emissions and vehicle manufacture.",
+      "methodology": "Multiply vehicle-km by the UK average petrol-car factor and divide by vehicle occupants to allocate a personal share. For Indian activity this is an international proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Passenger vehicles",
+        "location": "Row 54, Average car / Petrol / km",
+        "value": 0.16152,
+        "unit": "kg CO2e/vehicle_km"
+      }
+    },
+    {
+      "factor_id": "gb_average_local_bus_2026",
+      "category": "transport",
+      "activity_type": "average_local_bus",
+      "factor_value": 0.10151,
+      "activity_unit": "passenger_km",
+      "factor_unit": "kg CO2e/passenger_km",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "CO2, CH4 and N2O, as reported by DESNZ",
+      "components": {
+        "CO2": 0.10077,
+        "CH4": 0.00001,
+        "N2O": 0.00073
+      },
+      "boundary": "Average UK local-bus passenger travel; excludes well-to-tank emissions, which are listed separately in the source workbook.",
+      "methodology": "Multiply personal passenger-km by the average local-bus factor. For Indian activity this is an international proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Business travel- land",
+        "location": "Row 81, Average local bus / passenger.km",
+        "value": 0.10151,
+        "unit": "kg CO2e/passenger_km"
+      }
+    },
+    {
+      "factor_id": "gb_national_rail_2026",
+      "category": "transport",
+      "activity_type": "national_rail",
+      "factor_value": 0.03092,
+      "activity_unit": "passenger_km",
+      "factor_unit": "kg CO2e/passenger_km",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "CO2, CH4 and N2O, as reported by DESNZ",
+      "components": {
+        "CO2": 0.03056,
+        "CH4": 0.00008,
+        "N2O": 0.00028
+      },
+      "boundary": "Average UK national-rail passenger travel; excludes well-to-tank emissions, which are listed separately in the source workbook.",
+      "methodology": "Multiply personal passenger-km by the national-rail factor. For Indian activity this is an international proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Business travel- land",
+        "location": "Row 87, National rail / passenger.km",
+        "value": 0.03092,
+        "unit": "kg CO2e/passenger_km"
+      }
+    },
+    {
+      "factor_id": "gb_flight_international_economy_direct_2026",
+      "category": "flight",
+      "activity_type": "international_non_uk_economy",
+      "factor_value": 0.06449,
+      "activity_unit": "passenger_km",
+      "factor_unit": "kg CO2e/passenger_km",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "Direct CO2, CH4 and N2O; excludes non-CO2 aviation radiative-forcing uplift",
+      "components": {
+        "CO2": 0.06382,
+        "CH4": 0.00001,
+        "N2O": 0.00067
+      },
+      "boundary": "International non-UK-to-non-UK economy passenger flight; direct aviation effects only.",
+      "methodology": "Multiply one passenger's route passenger-km by the economy factor. Route must be international and neither endpoint may be the UK. For Indian activity this is an international proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "aviation_effects": "direct_only",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Business travel- air",
+        "location": "Row 33, International, to/from non-UK / Economy / Without RF",
+        "value": 0.06449,
+        "unit": "kg CO2e/passenger_km"
+      }
+    },
+    {
+      "factor_id": "gb_flight_international_economy_with_rf_2026",
+      "category": "flight",
+      "activity_type": "international_non_uk_economy",
+      "factor_value": 0.10916,
+      "activity_unit": "passenger_km",
+      "factor_unit": "kg CO2e/passenger_km",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e_with_aviation_rf",
+      "gas_coverage": "Direct CO2, CH4 and N2O plus DESNZ aviation radiative-forcing uplift",
+      "components": {
+        "CO2": 0.10849,
+        "CH4": 0.00001,
+        "N2O": 0.00067
+      },
+      "boundary": "International non-UK-to-non-UK economy passenger flight; includes the source's 70% uplift applied to CO2 for indirect non-CO2 aviation effects.",
+      "methodology": "Multiply one passenger's route passenger-km by the economy factor. The radiative-forcing uplift is uncertain and is not interchangeable with direct GHG-only CO2e. Route must be international and neither endpoint may be the UK. For Indian activity this is an international proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "aviation_effects": "with_radiative_forcing",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Business travel- air",
+        "location": "Row 33, International, to/from non-UK / Economy / With RF",
+        "value": 0.10916,
+        "unit": "kg CO2e/passenger_km"
+      }
+    },
+    {
+      "factor_id": "gb_food_waste_combustion_2026",
+      "category": "waste",
+      "activity_type": "organic_food_waste",
+      "factor_value": 0.00465358,
+      "activity_unit": "kg",
+      "factor_unit": "kg CO2e/kg",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "Aggregate factor; source does not itemize gases in this table",
+      "boundary": "Transport to energy-recovery facility only; downstream energy-recovery emissions are attributed to energy users under the source methodology.",
+      "methodology": "Multiply kg of organic food and drink waste by the source's combustion factor per tonne divided by 1000. This source warns the factors are not for lifecycle comparisons between waste-management options. Indian waste and treatment systems differ; proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "source_conversion": "4.65358 kg CO2e/tonne divided by 1000 kg/tonne.",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Waste disposal",
+        "location": "Row 49, Organic: food and drink waste / Combustion",
+        "value": 4.65358,
+        "unit": "kg CO2e/tonne"
+      }
+    },
+    {
+      "factor_id": "gb_food_waste_composting_2026",
+      "category": "waste",
+      "activity_type": "organic_food_waste",
+      "factor_value": 0.00900687,
+      "activity_unit": "kg",
+      "factor_unit": "kg CO2e/kg",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "Aggregate factor; source does not itemize gases in this table",
+      "boundary": "Transport to composting facility only; subsequent compost-related emissions are not attributed to the waste producer in the source methodology.",
+      "methodology": "Multiply kg of organic food and drink waste by the source's composting factor per tonne divided by 1000. This source warns the factors are not for lifecycle comparisons between waste-management options. Indian waste and treatment systems differ; proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "source_conversion": "9.00687 kg CO2e/tonne divided by 1000 kg/tonne.",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Waste disposal",
+        "location": "Row 49, Organic: food and drink waste / Composting",
+        "value": 9.00687,
+        "unit": "kg CO2e/tonne"
+      }
+    },
+    {
+      "factor_id": "gb_food_waste_landfill_2026",
+      "category": "waste",
+      "activity_type": "organic_food_waste",
+      "factor_value": 0.70033263,
+      "activity_unit": "kg",
+      "factor_unit": "kg CO2e/kg",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "Aggregate factor; source does not itemize gases in this table",
+      "boundary": "Gate-to-grave, including collection, transport and landfill emissions.",
+      "methodology": "Multiply kg of organic food and drink waste by the source's landfill factor per tonne divided by 1000. This source warns the factors are not for lifecycle comparisons between waste-management options. Indian waste and treatment systems differ; proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "source_conversion": "700.33263 kg CO2e/tonne divided by 1000 kg/tonne.",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Waste disposal",
+        "location": "Row 49, Organic: food and drink waste / Landfill",
+        "value": 700.33263,
+        "unit": "kg CO2e/tonne"
+      }
+    },
+    {
+      "factor_id": "gb_food_waste_anaerobic_digestion_2026",
+      "category": "waste",
+      "activity_type": "organic_food_waste",
+      "factor_value": 0.00900687,
+      "activity_unit": "kg",
+      "factor_unit": "kg CO2e/kg",
+      "geography": "GB",
+      "proxy_for": ["IN"],
+      "emissions_basis": "co2e",
+      "gas_coverage": "Aggregate factor; source does not itemize gases in this table",
+      "boundary": "Transport to anaerobic-digestion facility only; downstream energy and digestate effects are attributed elsewhere in the source methodology.",
+      "methodology": "Multiply kg of organic food and drink waste by the source's anaerobic-digestion factor per tonne divided by 1000. This source warns the factors are not for lifecycle comparisons between waste-management options. Indian waste and treatment systems differ; proxy only.",
+      "factor_version": "DESNZ-GHG-2026-v1",
+      "source_conversion": "9.00687 kg CO2e/tonne divided by 1000 kg/tonne.",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "publication_year": 2026,
+        "document": "Greenhouse gas reporting: conversion factors 2026, full set, version 1",
+        "sheet": "Waste disposal",
+        "location": "Row 49, Organic: food and drink waste / Anaerobic digestion",
+        "value": 9.00687,
+        "unit": "kg CO2e/tonne"
+      }
+    }
+  ],
+  "unavailable_factors": [
+    {
+      "category": "electricity",
+      "geography": "IN",
+      "reason": "The current CEA CO2 Baseline Database release and its applicable factor were not retrieved and independently verified during this implementation. No Indian electricity factor is active."
+    },
+    {
+      "category": "transport",
+      "geography": "IN",
+      "reason": "No Indian road passenger-kilometre, bus or rail factor with verified activity definition and boundary was approved for this dataset."
+    },
+    {
+      "category": "lpg",
+      "geography": "IN",
+      "reason": "No India-specific household LPG combustion factor with a verified mass/energy basis and documented gas coverage was approved for this dataset."
+    },
+    {
+      "category": "natural_gas",
+      "geography": "IN",
+      "reason": "No India-specific household natural-gas factor with verified calorific value and standard-volume conditions was approved for this dataset."
+    },
+    {
+      "category": "food",
+      "geography": "IN",
+      "reason": "No India-specific, product-level food lifecycle factor set was verified. Diet-type annual constants are not used."
+    },
+    {
+      "category": "flight",
+      "geography": "IN",
+      "reason": "The active flight factor is restricted to international non-UK routes and is an explicit UK-methodology proxy; domestic Indian flights are unsupported."
+    },
+    {
+      "category": "waste",
+      "geography": "IN",
+      "reason": "The active organic-food-waste factors are UK treatment-system proxies only; no India-specific waste composition and treatment factor set is active."
+    }
+  ]
+}

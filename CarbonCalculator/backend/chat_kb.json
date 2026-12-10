@@ -1,0 +1,150 @@
+{
+  "footprint_and_co2e": {
+    "answer": "A carbon footprint describes greenhouse-gas emissions associated with activities. EcoTrack reports supported activity calculations in kg CO2e. Different greenhouse gases have different warming effects; CO2-equivalent expresses covered gases relative to CO2 over a stated time horizon. Check each factor's gas coverage: a CO2-only factor is not a complete total-CO2e measure.",
+    "sources": [
+      {
+        "publisher": "U.S. Environmental Protection Agency",
+        "title": "Understanding Global Warming Potentials",
+        "source_url": "https://www.epa.gov/ghgemissions/understanding-global-warming-potentials"
+      },
+      {
+        "publisher": "EcoTrack",
+        "title": "Emissions factor gas-coverage metadata",
+        "source_url": null
+      }
+    ]
+  },
+  "calculations_and_factors": {
+    "answer": "For supported activities, EcoTrack validates the factor ID against the activity category, activity type, unit, and applicable geography. The basic calculation is activity quantity multiplied by the verified factor; category-specific rules also apply, such as allocating a car's vehicle-kilometres across its occupants. Factor records include publisher, year, boundary, gas coverage, version, and source location. The exact factor used is returned as source metadata.",
+    "sources": [
+      {
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "title": "Greenhouse gas reporting: conversion factors 2026",
+        "publication_year": 2026,
+        "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+      },
+      {
+        "publisher": "EcoTrack",
+        "title": "Emissions engine v2 and factor registry",
+        "source_url": null
+      }
+    ]
+  },
+  "activity_vs_estimate": {
+    "answer": "A dated activity is calculated from a logged quantity for a specific date and is reported as an activity total in kg CO2e. An annualized estimate applies the selected day, week, month, or year frequency to produce kg CO2e/year. EcoTrack stores and reports estimates separately; they are not added to dated activity totals.",
+    "sources": [
+      {
+        "publisher": "EcoTrack",
+        "title": "Activity tracking and annualization methodology",
+        "source_url": null
+      }
+    ]
+  },
+  "projected_vs_achieved": {
+    "answer": "A projected reduction is a modeled scenario based on stated assumptions and compatible verified factors. It is not evidence that emissions were actually reduced. EcoTrack does not label a reduction achieved unless a measured post-action activity comparison is available; current recommendations report actual achieved reductions as not measured.",
+    "sources": [
+      {
+        "publisher": "EcoTrack",
+        "title": "Personalized recommendation methodology",
+        "source_url": null
+      }
+    ]
+  },
+  "proxy_and_coverage": {
+    "answer": "An international proxy is a factor from a different geography used only where that factor explicitly allows the target country and proxy use was opted into. It is not a country-specific measurement. Categories with no verified factor, and categories with no logged activity, are unknown or unavailable—not zero.",
+    "sources": [
+      {
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "title": "Greenhouse gas reporting: conversion factors 2026",
+        "publication_year": 2026,
+        "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+      },
+      {
+        "publisher": "EcoTrack",
+        "title": "Factor registry geography and coverage metadata",
+        "source_url": null
+      }
+    ]
+  },
+  "general_guidance": {
+    "answer": "To reduce your footprint responsibly, first record activity quantities, dates, and units consistently, then review the categories with the most logged emissions. As a simple challenge, track avoidable travel, electricity or fuel use, and food waste where practical. EcoTrack will not attach a numerical saving to an action unless its verified factors support a compatible comparison.",
+    "sources": [
+      {
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "title": "Greenhouse gas reporting: conversion factors 2026",
+        "publication_year": 2026,
+        "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+      },
+      {
+        "publisher": "EcoTrack",
+        "title": "Activity tracking and recommendation methodology",
+        "source_url": null
+      }
+    ]
+  },
+  "transport_guidance": {
+    "answer": "Record travel mode and distance using the matching unit. EcoTrack can project a local-bus-to-national-rail scenario only for the same passenger-kilometres and compatible factors. For Indian activity those available factors are UK international proxies, exclude well-to-tank emissions, and do not establish an India-specific result.",
+    "sources": [
+      {
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "title": "Greenhouse gas reporting: conversion factors 2026",
+        "publication_year": 2026,
+        "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+      }
+    ]
+  },
+  "electricity_guidance": {
+    "answer": "For home energy tracking, log metered electricity in kWh. The active factor catalog has a UK grid factor and marks its use for India as an international proxy; it is not an India-specific grid estimate. The current catalog does not support a quantified reduction from using fewer kWh.",
+    "sources": [
+      {
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "title": "Greenhouse gas reporting: conversion factors 2026",
+        "publication_year": 2026,
+        "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+      }
+    ]
+  },
+  "fuel_guidance": {
+    "answer": "Keep LPG mass in kg and natural-gas volume in m3 as separate activity types. The currently available UK combustion factors are international proxies for India and exclude upstream fuel production and distribution. The catalog does not provide a compatible household-fuel switching scenario.",
+    "sources": [
+      {
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "title": "Greenhouse gas reporting: conversion factors 2026",
+        "publication_year": 2026,
+        "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+      }
+    ]
+  },
+  "flight_guidance": {
+    "answer": "The active flight factors cover international economy routes where neither endpoint is the UK; they do not cover domestic Indian flights or routes to or from the UK. The factor choice distinguishes direct-only emissions from a factor including aviation radiative-forcing uplift. These UK factors are proxies for India, and the current catalog does not support a route-compatible alternative-mode reduction estimate.",
+    "sources": [
+      {
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "title": "Greenhouse gas reporting: conversion factors 2026",
+        "publication_year": 2026,
+        "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+      }
+    ]
+  },
+  "waste_guidance": {
+    "answer": "Record organic food-waste mass and its treatment route separately. The available UK waste factors are international proxies for India and have different system boundaries. Their source explicitly says the factors are not suitable for lifecycle comparisons, so EcoTrack does not use them to claim a saving from switching treatment routes.",
+    "sources": [
+      {
+        "publisher": "UK Department for Energy Security and Net Zero",
+        "title": "Greenhouse gas reporting: conversion factors 2026",
+        "publication_year": 2026,
+        "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+      }
+    ]
+  },
+  "food_guidance": {
+    "answer": "Continue recording food activity with product and quantity details. The current factor catalog does not contain verified product-level food factors for India, so EcoTrack cannot produce a supported product-specific footprint or savings estimate from those records.",
+    "sources": [
+      {
+        "publisher": "EcoTrack",
+        "title": "Emission factor catalog coverage",
+        "source_url": null
+      }
+    ]
+  }
+}
