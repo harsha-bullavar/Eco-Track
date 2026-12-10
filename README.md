@@ -4,6 +4,45 @@ EcoTrack is a full-stack personal carbon-footprint application for recording dat
 
 EcoTrack 2.0 combines a Flask/SQLAlchemy backend with a React and TypeScript frontend. It preserves the original carbon-footprint calculator while adding persistent activity tracking, annual estimate storage, factor provenance, secure APIs, mobile-responsive pages and an accessibility-conscious workspace UI.
 
+EcoTrack is designed to run locally as a full-stack application. It does not currently have a live public deployment.
+
+## Application screenshots
+
+### Main preview
+
+<p align="center">
+  <img src="screenshots/landing.png" alt="EcoTrack landing page" width="100%">
+</p>
+
+**Landing page:** A dark-green portfolio preview introducing EcoTrack's climate-data workspace and primary actions.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="screenshots/dashboard.png" alt="EcoTrack dashboard" width="100%">
+      <strong>Dashboard</strong><br>
+      Logged activity totals, annual-estimate separation and dated-record coverage.
+    </td>
+    <td width="50%" align="center">
+      <img src="screenshots/activity-logging.png" alt="EcoTrack activity logging" width="100%">
+      <strong>Activity logging</strong><br>
+      Category, quantity, date, target country and verified factor selection.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="screenshots/eco-assistant.png" alt="EcoTrack Eco Assistant" width="100%">
+      <strong>Eco Assistant</strong><br>
+      Rule-based guidance grounded in logged activity and source metadata.
+    </td>
+    <td width="50%" align="center">
+      <img src="screenshots/analytics.png" alt="EcoTrack analytics" width="100%">
+      <strong>Analytics</strong><br>
+      Logged daily, weekly, monthly and yearly totals plus historical trends.
+    </td>
+  </tr>
+</table>
+
 ## Project origin
 
 EcoTrack originated as a collaborative hackathon project and was subsequently enhanced into the EcoTrack 2.0 portfolio project.
